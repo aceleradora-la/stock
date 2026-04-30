@@ -1,6 +1,6 @@
 {
     "name": "Stock currency valuation",
-    "version": "18.0.1.1.0",
+    "version": "19.0.1.0.0",
     "category": "Warehouse Management",
     "sequence": 14,
     "summary": "",
@@ -20,7 +20,7 @@
         "views/stock_valuation_layer.xml",
         "wizard/stock_valuation_layer_revaluation_views.xml",
     ],
-    "installable": False,
+    "installable": True,
     "auto_install": False,
     "application": False,
     "assets": {},
